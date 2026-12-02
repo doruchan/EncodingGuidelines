@@ -6,12 +6,15 @@
 name: build-ffmpeg-ocio
 
 on:
+  push:
+    branches:
+      - "actions"
   workflow_dispatch:
     inputs:
       ref:
         description: "EncodingGuidelines tag, branch or commit"
         required: true
-        default: "actions"
+        default: "main"
       ffmpeg_version:
         description: "FFmpeg version in the Linux script name (ffmpeg-<version>-rhel9-build.sh)"
         required: true
