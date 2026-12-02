@@ -1,11 +1,7 @@
-# Save as .github/workflows/build-ffmpeg-ocio.yml in your private build repo.
-#
 # Builds FFmpeg (with the OCIO filter) using the conan/ folder of
 # AcademySoftwareFoundation/EncodingGuidelines.
-#   - Rocky 9.5: rockylinux:9.5 container on a Linux runner
+#   - Rocky 9.5: rockylinux:9 container on a Linux runner
 #   - Windows:   MSYS2 MinGW64 (the repo's documented Windows route)
-#
-# FIRST DRAFT, NOT YET RUN. Expect to iterate on the package lists and script names.
 
 name: build-ffmpeg-ocio
 
@@ -15,7 +11,7 @@ on:
       ref:
         description: "EncodingGuidelines tag, branch or commit"
         required: true
-        default: "main"
+        default: "actions"
       ffmpeg_version:
         description: "FFmpeg version in the Linux script name (ffmpeg-<version>-rhel9-build.sh)"
         required: true
