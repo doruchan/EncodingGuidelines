@@ -6,9 +6,6 @@
 name: build-ffmpeg-ocio
 
 on:
-  push:
-    branches:
-      - "actions"
   workflow_dispatch:
     inputs:
       ref:
