@@ -22,7 +22,6 @@ permissions:
 
 jobs:
   rocky9:
-    # To run on your own mini PC instead, use: runs-on: [self-hosted, linux]
     runs-on: ubuntu-latest
     container: rockylinux:9
     timeout-minutes: 360
@@ -38,9 +37,7 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: AcademySoftwareFoundation/EncodingGuidelines
           ref: ${{ inputs.ref }}
-          path: EncodingGuidelines
 
       - name: Build with Conan
         shell: bash
@@ -94,9 +91,7 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: AcademySoftwareFoundation/EncodingGuidelines
           ref: ${{ inputs.ref }}
-          path: EncodingGuidelines
 
       - name: Build with Conan
         working-directory: EncodingGuidelines/conan
