@@ -95,6 +95,10 @@ jobs:
           ref: ${{ inputs.ref }}
           path: EncodingGuidelines
 
+      - name: LS
+        working-directory: EncodingGuidelines
+        run: ls -la
+
       - name: Build with Conan
         working-directory: EncodingGuidelines/conan
         run: |
